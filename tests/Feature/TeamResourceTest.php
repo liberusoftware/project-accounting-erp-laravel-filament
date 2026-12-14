@@ -9,7 +9,6 @@ use Liberu\Foundation\OrganizationsFilament\Resources\TeamResource\Pages\ListTea
 use Liberu\Foundation\RolesPermissions\Enums\Role as RoleEnum;
 use Liberu\Foundation\RolesPermissions\Models\Role;
 use Livewire\Livewire;
-use Spatie\Permission\Models\Role;
 
 uses(RefreshDatabase::class);
 
