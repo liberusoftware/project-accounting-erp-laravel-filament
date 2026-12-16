@@ -93,7 +93,7 @@ jobs:
           curl --fail --silent --show-error --retry 5 --retry-delay 10 "$HEALTHCHECK_URL"
 
       - name: Roll back failed rollout
-        if: failure()
+        if: failure() && env.KUBECONFIG != ''
         run: |
           kubectl rollout undo deployment/accounting-erp-laravel \
             --namespace accounting-erp-laravel || true
