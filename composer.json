@@ -606,10 +606,10 @@
     },
     "minimum-stability": "dev",
     "prefer-stable": true,
-    "homepage": "https://github.com/liberusoftware/project-accounting-erp-laravel-filament",
+    "homepage": "https://github.com/liberusoftware/project-accounting-erp-laravel-php-filament",
     "support": {
-        "issues": "https://github.com/liberusoftware/project-accounting-erp-laravel-filament/issues",
-        "source": "https://github.com/liberusoftware/project-accounting-erp-laravel-filament"
+        "issues": "https://github.com/liberusoftware/project-accounting-erp-laravel-php-filament/issues",
+        "source": "https://github.com/liberusoftware/project-accounting-erp-laravel-php-filament"
     },
     "repositories": [
         {
